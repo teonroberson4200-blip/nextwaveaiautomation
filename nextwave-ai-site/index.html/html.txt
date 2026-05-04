@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextWave AI Automation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@500;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .orbitron { font-family: 'Orbitron', sans-serif; }
+    .neon-cyan { text-shadow: 0 0 20px #00F0FF, 0 0 40px #00F0FF; }
+    .neon-purple { text-shadow: 0 0 20px #B026FF, 0 0 40px #B026FF; }
+    .neon-glow { filter: drop-shadow(0 0 25px #00F0FF) drop-shadow(0 0 40px #B026FF); }
+  </style>
+</head>
+<body class="bg-[#0F1A3D] text-white">
+
+  <!-- NAV -->
+  <nav class="border-b border-white/10 bg-[#0F1A3D]/80 backdrop-blur-lg fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="NextWave" class="h-10 neon-glow">
+        <div>
+          <span class="text-2xl font-bold orbitron tracking-tighter">NEXTWAVE</span>
+          <span class="text-xs block -mt-1 text-cyan">AI AUTOMATION</span>
+        </div>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-cyan transition">Solutions</a>
+        <a href="#" class="hover:text-cyan transition">Features</a>
+        <a href="#" class="hover:text-cyan transition">Pricing</a>
+        <a href="#" class="hover:text-cyan transition">Blog</a>
+        <a href="#mission" class="hover:text-cyan transition">About</a>
+      </div>
+      <a href="#" class="bg-[#FF2ED5] hover:bg-[#FF2ED5]/90 px-6 py-3 rounded-2xl font-medium text-sm transition">Get Started Free</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center pt-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <h1 class="text-6xl md:text-7xl font-bold orbitron leading-none neon-cyan">
+          Ride the Next<br>Wave of AI
+        </h1>
+        <p class="text-xl text-white/90 max-w-lg">
+          Simple AI Automation That Saves Small Businesses 20+ Hours Every Week
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#" class="bg-[#FF2ED5] px-8 py-4 rounded-2xl font-semibold text-lg hover:scale-105 transition">Start Free Trial</a>
+          <a href="#" class="border border-cyan px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-white/10 transition">Watch 2-Min Demo</a>
+        </div>
+      </div>
+      <div class="relative flex justify-center">
+        <img src="logo.png" alt="NextWave Logo" class="w-full max-w-md neon-glow">
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION, VISION & VALUES -->
+  <section id="mission" class="py-24 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold orbitron text-center mb-16 neon-cyan">Our Mission, Vision & Values</h2>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Mission -->
+        <div class="bg-white/5 border border-cyan/30 rounded-3xl p-8">
+          <h3 class="text-cyan text-xl font-semibold mb-4">Our Mission</h3>
+          <p class="text-white/90">To empower small businesses with simple, powerful AI automation that saves 15–20 hours every week, eliminates repetitive tasks, and turns everyday operations into effortless growth engines — so owners can focus on what they love most: serving customers and building their dreams.</p>
+        </div>
+        
+        <!-- Vision -->
+        <div class="bg-white/5 border border-purple/30 rounded-3xl p-8">
+          <h3 class="text-purple text-xl font-semibold mb-4">Our Vision</h3>
+          <p class="text-white/90">We envision a future where every small business runs effortlessly through intelligent automation — giving owners back their time, freedom, and joy of entrepreneurship so they can grow without burnout and create the businesses (and lives) they’ve always dreamed of.</p>
+        </div>
+        
+        <!-- Values -->
+        <div class="bg-white/5 border border-white/30 rounded-3xl p-8">
+          <h3 class="text-white text-xl font-semibold mb-4">Our Core Values</h3>
+          <ul class="space-y-4 text-white/90">
+            <li><span class="text-cyan font-medium">Simplicity Wins</span> – Making complex AI simple and accessible for everyone.</li>
+            <li><span class="text-purple font-medium">Small Business First</span> – Prioritizing the needs of small teams and entrepreneurs.</li>
+            <li><span class="text-cyan font-medium">Relentless Innovation</span> – Continuously pushing the boundaries of automation technology.</li>
+            <li><span class="text-purple font-medium">Trust Through Transparency</span> – Building confidence with clear, honest communication.</li>
+            <li><span class="text-cyan font-medium">Empowerment Over Replacement</span> – Enhancing human potential rather than replacing it.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0A1328] py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center text-white/60 text-sm">
+      © 2026 NextWave AI Automation • All Rights Reserved<br>
+      hello@nextwaveai.com • (317) 555-0123 • nextwaveai.com
+    </div>
+  </footer>
+
+</body>
+</html>
